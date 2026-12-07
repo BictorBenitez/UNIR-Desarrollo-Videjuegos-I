@@ -1,0 +1,1718 @@
+fileFormatVersion: 2
+guid: 89225b0fa78e22240b929cb24bfede38
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1960338233287377985
+    second: twinbee_original_542x371_transparente_0
+  - first:
+      213: -5037345669872431425
+    second: twinbee_original_542x371_transparente_1
+  - first:
+      213: 891281703729510040
+    second: twinbee_original_542x371_transparente_2
+  - first:
+      213: -5355435941097552321
+    second: twinbee_original_542x371_transparente_3
+  - first:
+      213: -7560734805220210225
+    second: twinbee_original_542x371_transparente_4
+  - first:
+      213: 3663265456095090019
+    second: twinbee_original_542x371_transparente_5
+  - first:
+      213: -7673168025013803437
+    second: twinbee_original_542x371_transparente_6
+  - first:
+      213: -739092330302501353
+    second: twinbee_original_542x371_transparente_7
+  - first:
+      213: -6942779185019425770
+    second: twinbee_original_542x371_transparente_8
+  - first:
+      213: -7771652549292084537
+    second: twinbee_original_542x371_transparente_9
+  - first:
+      213: -3936344827487118686
+    second: twinbee_original_542x371_transparente_10
+  - first:
+      213: -9215189074879000104
+    second: twinbee_original_542x371_transparente_11
+  - first:
+      213: 3220396644953507629
+    second: twinbee_original_542x371_transparente_12
+  - first:
+      213: 2170361698820036739
+    second: twinbee_original_542x371_transparente_13
+  - first:
+      213: 3491945165279483094
+    second: twinbee_original_542x371_transparente_14
+  - first:
+      213: -3911036375377582335
+    second: twinbee_original_542x371_transparente_15
+  - first:
+      213: 8425989272024506549
+    second: twinbee_original_542x371_transparente_16
+  - first:
+      213: -4051172361048040920
+    second: twinbee_original_542x371_transparente_17
+  - first:
+      213: 1104845847463025253
+    second: twinbee_original_542x371_transparente_18
+  - first:
+      213: -6861278071306775326
+    second: twinbee_original_542x371_transparente_19
+  - first:
+      213: -5608169808608027307
+    second: twinbee_original_542x371_transparente_20
+  - first:
+      213: 3861558320417560273
+    second: twinbee_original_542x371_transparente_21
+  - first:
+      213: 4586435018909031288
+    second: twinbee_original_542x371_transparente_22
+  - first:
+      213: -541720803769197820
+    second: twinbee_original_542x371_transparente_23
+  - first:
+      213: 1417387868205196304
+    second: twinbee_original_542x371_transparente_24
+  - first:
+      213: 6351276441783117120
+    second: twinbee_original_542x371_transparente_25
+  - first:
+      213: -100318562742369730
+    second: twinbee_original_542x371_transparente_26
+  - first:
+      213: 6389641052173269509
+    second: twinbee_original_542x371_transparente_27
+  - first:
+      213: -3208161269731580135
+    second: twinbee_original_542x371_transparente_28
+  - first:
+      213: -2367426228778963835
+    second: twinbee_original_542x371_transparente_29
+  - first:
+      213: -8092463846296603107
+    second: twinbee_original_542x371_transparente_30
+  - first:
+      213: 1664685467006087939
+    second: twinbee_original_542x371_transparente_31
+  - first:
+      213: 4434043116739982799
+    second: twinbee_original_542x371_transparente_32
+  - first:
+      213: -3950741666185523010
+    second: twinbee_original_542x371_transparente_33
+  - first:
+      213: 5706717326052086787
+    second: twinbee_original_542x371_transparente_34
+  - first:
+      213: -2949065992017112712
+    second: twinbee_original_542x371_transparente_35
+  - first:
+      213: -7792156727015861392
+    second: twinbee_original_542x371_transparente_36
+  - first:
+      213: -351639306242976317
+    second: twinbee_original_542x371_transparente_37
+  - first:
+      213: 4274404034176750165
+    second: twinbee_original_542x371_transparente_38
+  - first:
+      213: -8744091896044241385
+    second: twinbee_original_542x371_transparente_39
+  - first:
+      213: -5780987200276077553
+    second: twinbee_original_542x371_transparente_40
+  - first:
+      213: 8746361888582434643
+    second: twinbee_original_542x371_transparente_41
+  - first:
+      213: -8519498398987405203
+    second: twinbee_original_542x371_transparente_42
+  - first:
+      213: 4919366451127985456
+    second: twinbee_original_542x371_transparente_43
+  - first:
+      213: -9032753721231956275
+    second: twinbee_original_542x371_transparente_44
+  - first:
+      213: 173596569276234612
+    second: twinbee_original_542x371_transparente_45
+  - first:
+      213: 2107624168205304452
+    second: twinbee_original_542x371_transparente_46
+  - first:
+      213: 2023287001815390314
+    second: twinbee_original_542x371_transparente_47
+  - first:
+      213: -9063005732704549857
+    second: twinbee_original_542x371_transparente_48
+  - first:
+      213: -5434164628265986764
+    second: twinbee_original_542x371_transparente_49
+  - first:
+      213: -2099655811293158333
+    second: twinbee_original_542x371_transparente_50
+  - first:
+      213: 6886181396229847712
+    second: twinbee_original_542x371_transparente_51
+  - first:
+      213: -2174048433646674391
+    second: twinbee_original_542x371_transparente_52
+  - first:
+      213: -8583953762507463397
+    second: twinbee_original_542x371_transparente_53
+  - first:
+      213: -559571347653587758
+    second: twinbee_original_542x371_transparente_54
+  - first:
+      213: 6504072383889662881
+    second: twinbee_original_542x371_transparente_55
+  - first:
+      213: 5967452605878297504
+    second: twinbee_original_542x371_transparente_56
+  - first:
+      213: -6426489117944355487
+    second: twinbee_original_542x371_transparente_57
+  - first:
+      213: 2365079790969209035
+    second: twinbee_original_542x371_transparente_58
+  - first:
+      213: -6853401409238363981
+    second: twinbee_original_542x371_transparente_59
+  - first:
+      213: 8800802421384591191
+    second: twinbee_original_542x371_transparente_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 25
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlueTwinBee_Front
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 345
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14406b2ac35843b10800000000000000
+      internalID: 1960338233287377985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_1
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 288
+        width: 42
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbec6606dc0c71ab0800000000000000
+      internalID: -5037345669872431425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_2
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 295
+        width: 63
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8963a91ccf77e5c00800000000000000
+      internalID: 891281703729510040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_3
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 288
+        width: 42
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f364589c26bada5b0800000000000000
+      internalID: -5355435941097552321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_4
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 294
+        width: 66
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9caedc0cfd21790800000000000000
+      internalID: -7560734805220210225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueTwinBee_30
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 312
+        width: 34
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 365d184068886d230800000000000000
+      internalID: 3663265456095090019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlueTwinBee_60
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 311
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356aa2fd55e638590800000000000000
+      internalID: -7673168025013803437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_7
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 279
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e8a1401773eb5f0800000000000000
+      internalID: -739092330302501353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_8
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 281
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ce0fa9d1b46af90800000000000000
+      internalID: -6942779185019425770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_9
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 281
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2bfa1be2b852490800000000000000
+      internalID: -7771652549292084537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_10
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 277
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa1f2c2c3b4f59c0800000000000000
+      internalID: -3936344827487118686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_11
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 279
+        width: 42
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1d6cd4c521d1080800000000000000
+      internalID: -9215189074879000104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_12
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 278
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27405aafa521bc20800000000000000
+      internalID: 3220396644953507629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_13
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 288
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388184c477cae1e10800000000000000
+      internalID: 2170361698820036739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_14
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 288
+        width: 34
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d450af60a1e57030800000000000000
+      internalID: 3491945165279483094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_15
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 238
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 107ecfd532539b9c0800000000000000
+      internalID: -3911036375377582335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_16
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 242
+        width: 41
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0e540a9902fe470800000000000000
+      internalID: 8425989272024506549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_17
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 241
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ad9df933857c7c0800000000000000
+      internalID: -4051172361048040920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_18
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 239
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a599dc173355f00800000000000000
+      internalID: 1104845847463025253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_19
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 239
+        width: 41
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4159e52f7d7c0a0800000000000000
+      internalID: -6861278071306775326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_20
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 236
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55d19ddb547cb22b0800000000000000
+      internalID: -5608169808608027307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_21
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 193
+        width: 57
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d651ff35d2079530800000000000000
+      internalID: 3861558320417560273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_22
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 194
+        width: 84
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b1c77895a46af30800000000000000
+      internalID: 4586435018909031288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_23
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 202
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40bd5e39ccb6b78f0800000000000000
+      internalID: -541720803769197820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 190
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014a159a1c29ba310800000000000000
+      internalID: 1417387868205196304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_25
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 192
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0452ac6f544442850800000000000000
+      internalID: 6351276441783117120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_26
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 191
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e320d577cc89b9ef0800000000000000
+      internalID: -100318562742369730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_27
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 193
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a7a05eea09ca850800000000000000
+      internalID: 6389641052173269509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_28
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 193
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917ab7f92525a73d0800000000000000
+      internalID: -3208161269731580135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_29
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 192
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58cefa95366352fd0800000000000000
+      internalID: -2367426228778963835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 154
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16bccbe10bc1bf80800000000000000
+      internalID: -8092463846296603107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_31
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 153
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30337a3cc962a1710800000000000000
+      internalID: 1664685467006087939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_32
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 151
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc57d0cd8b2e88d30800000000000000
+      internalID: 4434043116739982799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_33
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 151
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb05da3f2652c29c0800000000000000
+      internalID: -3950741666185523010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_34
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 152
+        width: 36
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304d6ec2c25523f40800000000000000
+      internalID: 5706717326052086787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_35
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 100
+        width: 91
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87192a6ea10d217d0800000000000000
+      internalID: -2949065992017112712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_36
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 143
+        width: 52
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0739c0ccdb2bcd390800000000000000
+      internalID: -7792156727015861392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_37
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 142
+        width: 48
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5925ef9e9be1bf0800000000000000
+      internalID: -351639306242976317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_38
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 142
+        width: 45
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5521a9382dbb15b30800000000000000
+      internalID: 4274404034176750165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_39
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 115
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e39ecafbeb6a680800000000000000
+      internalID: -8744091896044241385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_40
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 113
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04e67435cec5cfa0800000000000000
+      internalID: -5780987200276077553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_41
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 112
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f78f52cc1516970800000000000000
+      internalID: 8746361888582434643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_42
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 113
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68b8d72859a4c980800000000000000
+      internalID: -8519498398987405203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_43
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 113
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035257f29b9154440800000000000000
+      internalID: 4919366451127985456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_44
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 72
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6a16e195635a280800000000000000
+      internalID: -9032753721231956275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_45
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 75
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bbfe5f82db86200800000000000000
+      internalID: 173596569276234612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_46
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 72
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482c7e9a309cf3d10800000000000000
+      internalID: 2107624168205304452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_47
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 73
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a681fddeec8241c10800000000000000
+      internalID: 2023287001815390314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_48
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 74
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1401d0dd4cb93280800000000000000
+      internalID: -9063005732704549857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_49
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 17
+        width: 255
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4359631ef08f594b0800000000000000
+      internalID: -5434164628265986764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_50
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 32
+        width: 50
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34469410a268cd2e0800000000000000
+      internalID: -2099655811293158333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_51
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 34
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aafe2dce71a09f50800000000000000
+      internalID: 6886181396229847712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_52
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 9
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92edefbd77a34d1e0800000000000000
+      internalID: -2174048433646674391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_53
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 8
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b156d51688bafd880800000000000000
+      internalID: -8583953762507463397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_54
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 8
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc0f94f2d00c38f0800000000000000
+      internalID: -559571347653587758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_55
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 8
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3eb238f5b134a50800000000000000
+      internalID: 6504072383889662881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_56
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 8
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3ea533786a0d250800000000000000
+      internalID: 5967452605878297504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_57
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 8
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165630c323680d6a0800000000000000
+      internalID: -6426489117944355487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_58
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 7
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0cc260a8372d020800000000000000
+      internalID: 2365079790969209035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_59
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 9
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b09f2baab3d3e0a0800000000000000
+      internalID: -6853401409238363981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twinbee_original_542x371_transparente_60
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 11
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 757b6017c2bb22a70800000000000000
+      internalID: 8800802421384591191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fe10222b930360540996627f97e2fdf5
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlueTwinBee_30: 3663265456095090019
+      BlueTwinBee_60: -7673168025013803437
+      BlueTwinBee_Front: 1960338233287377985
+      twinbee_original_542x371_transparente_1: -5037345669872431425
+      twinbee_original_542x371_transparente_10: -3936344827487118686
+      twinbee_original_542x371_transparente_11: -9215189074879000104
+      twinbee_original_542x371_transparente_12: 3220396644953507629
+      twinbee_original_542x371_transparente_13: 2170361698820036739
+      twinbee_original_542x371_transparente_14: 3491945165279483094
+      twinbee_original_542x371_transparente_15: -3911036375377582335
+      twinbee_original_542x371_transparente_16: 8425989272024506549
+      twinbee_original_542x371_transparente_17: -4051172361048040920
+      twinbee_original_542x371_transparente_18: 1104845847463025253
+      twinbee_original_542x371_transparente_19: -6861278071306775326
+      twinbee_original_542x371_transparente_2: 891281703729510040
+      twinbee_original_542x371_transparente_20: -5608169808608027307
+      twinbee_original_542x371_transparente_21: 3861558320417560273
+      twinbee_original_542x371_transparente_22: 4586435018909031288
+      twinbee_original_542x371_transparente_23: -541720803769197820
+      twinbee_original_542x371_transparente_24: 1417387868205196304
+      twinbee_original_542x371_transparente_25: 6351276441783117120
+      twinbee_original_542x371_transparente_26: -100318562742369730
+      twinbee_original_542x371_transparente_27: 6389641052173269509
+      twinbee_original_542x371_transparente_28: -3208161269731580135
+      twinbee_original_542x371_transparente_29: -2367426228778963835
+      twinbee_original_542x371_transparente_3: -5355435941097552321
+      twinbee_original_542x371_transparente_30: -8092463846296603107
+      twinbee_original_542x371_transparente_31: 1664685467006087939
+      twinbee_original_542x371_transparente_32: 4434043116739982799
+      twinbee_original_542x371_transparente_33: -3950741666185523010
+      twinbee_original_542x371_transparente_34: 5706717326052086787
+      twinbee_original_542x371_transparente_35: -2949065992017112712
+      twinbee_original_542x371_transparente_36: -7792156727015861392
+      twinbee_original_542x371_transparente_37: -351639306242976317
+      twinbee_original_542x371_transparente_38: 4274404034176750165
+      twinbee_original_542x371_transparente_39: -8744091896044241385
+      twinbee_original_542x371_transparente_4: -7560734805220210225
+      twinbee_original_542x371_transparente_40: -5780987200276077553
+      twinbee_original_542x371_transparente_41: 8746361888582434643
+      twinbee_original_542x371_transparente_42: -8519498398987405203
+      twinbee_original_542x371_transparente_43: 4919366451127985456
+      twinbee_original_542x371_transparente_44: -9032753721231956275
+      twinbee_original_542x371_transparente_45: 173596569276234612
+      twinbee_original_542x371_transparente_46: 2107624168205304452
+      twinbee_original_542x371_transparente_47: 2023287001815390314
+      twinbee_original_542x371_transparente_48: -9063005732704549857
+      twinbee_original_542x371_transparente_49: -5434164628265986764
+      twinbee_original_542x371_transparente_50: -2099655811293158333
+      twinbee_original_542x371_transparente_51: 6886181396229847712
+      twinbee_original_542x371_transparente_52: -2174048433646674391
+      twinbee_original_542x371_transparente_53: -8583953762507463397
+      twinbee_original_542x371_transparente_54: -559571347653587758
+      twinbee_original_542x371_transparente_55: 6504072383889662881
+      twinbee_original_542x371_transparente_56: 5967452605878297504
+      twinbee_original_542x371_transparente_57: -6426489117944355487
+      twinbee_original_542x371_transparente_58: 2365079790969209035
+      twinbee_original_542x371_transparente_59: -6853401409238363981
+      twinbee_original_542x371_transparente_60: 8800802421384591191
+      twinbee_original_542x371_transparente_7: -739092330302501353
+      twinbee_original_542x371_transparente_8: -6942779185019425770
+      twinbee_original_542x371_transparente_9: -7771652549292084537
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

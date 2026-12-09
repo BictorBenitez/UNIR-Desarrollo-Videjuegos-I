@@ -7,6 +7,7 @@ public class TwinBee : MonoBehaviour
 {
     [Header ("Prefabs")]   
     [SerializeField] GameObject shotPrefab;
+    [SerializeField] Transform shotPosition;
 
     [Header("Input Actions")]
     [SerializeField] InputActionReference move;
@@ -42,7 +43,7 @@ public class TwinBee : MonoBehaviour
         if (mustShot)
         {
             mustShot = false;
-            Instantiate(shotPrefab, transform.position, Quaternion.identity);
+            Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
         }
         //transform.position += (Vector3)(rawMovement * 10f) * Time.deltaTime;
     }

@@ -5,6 +5,10 @@ using UnityEngine.InputSystem;
 
 public class TwinBee : MonoBehaviour
 {
+    [Header ("Prefabs")]   
+    [SerializeField] GameObject shotPrefab;
+
+    [Header("Input Actions")]
     [SerializeField] InputActionReference move;
     [SerializeField] InputActionReference shot;
     [SerializeField] InputActionReference bomb;
@@ -22,9 +26,9 @@ public class TwinBee : MonoBehaviour
         move.action.started += OnMove;
         move.action.performed += OnMove;
         move.action.canceled += OnMove;
-    }
-   
 
+        shot.action.started += OnShot;
+    }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -35,7 +39,12 @@ public class TwinBee : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        transform.position += (Vector3)(rawMovement * 10f) * Time.deltaTime;
+        if (mustShot)
+        {
+            mustShot = false;
+            Instantiate(shotPrefab, transform.position, Quaternion.identity);
+        }
+        //transform.position += (Vector3)(rawMovement * 10f) * Time.deltaTime;
     }
 
     private void FixedUpdate()
@@ -51,12 +60,20 @@ public class TwinBee : MonoBehaviour
         move.action.started -= OnMove;
         move.action.performed -= OnMove;
         move.action.canceled -= OnMove;
+
+        shot.action.started -= OnShot;
     }
 
     Vector2 rawMovement;
     private void OnMove(InputAction.CallbackContext ctx)
     {
         rawMovement = ctx.ReadValue<Vector2>();
-        Debug.Log($"OnMove {ctx.action} - {ctx.phase}");
     }
+
+    bool mustShot = false;
+    private void OnShot(InputAction.CallbackContext context)
+    {
+        mustShot = true;
+    }
+
 }

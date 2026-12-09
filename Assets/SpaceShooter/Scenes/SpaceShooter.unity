@@ -469,6 +469,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dac0307f3f66f6d4a82ad21632344f7a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TwinBee
+  shotPrefab: {fileID: 4844951571814281033, guid: 02379b3202aa8eb42b164e08f3947364, type: 3}
   move: {fileID: -3343291401431892187, guid: aa93e75c6f797da4087012b61fdc97dc, type: 3}
   shot: {fileID: -6158368553501701722, guid: aa93e75c6f797da4087012b61fdc97dc, type: 3}
   bomb: {fileID: -7040909502500921764, guid: aa93e75c6f797da4087012b61fdc97dc, type: 3}

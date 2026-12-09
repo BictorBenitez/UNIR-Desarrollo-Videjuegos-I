@@ -374,6 +374,7 @@ GameObject:
   m_Component:
   - component: {fileID: 982874778}
   - component: {fileID: 982874777}
+  - component: {fileID: 982874779}
   m_Layer: 0
   m_Name: BlueTwinBee_Front
   m_TagString: Untagged
@@ -456,6 +457,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &982874779
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 982874776}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dac0307f3f66f6d4a82ad21632344f7a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TwinBee
+  move: {fileID: -3343291401431892187, guid: aa93e75c6f797da4087012b61fdc97dc, type: 3}
+  shot: {fileID: -6158368553501701722, guid: aa93e75c6f797da4087012b61fdc97dc, type: 3}
+  bomb: {fileID: -7040909502500921764, guid: aa93e75c6f797da4087012b61fdc97dc, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

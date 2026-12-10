@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 using TMPro;
 
 
-public class TwinBee : MonoBehaviour
+public class Player : MonoBehaviour
 {
     [Header ("Prefabs")]   
     [SerializeField] GameObject shotPrefab;

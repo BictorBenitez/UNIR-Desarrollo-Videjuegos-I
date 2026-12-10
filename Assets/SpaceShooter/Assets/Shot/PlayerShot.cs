@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Shot : MonoBehaviour
+public class PlayerShot : MonoBehaviour
 {
     [SerializeField] private float Speed = 5f;
     [SerializeField] private float LifeTime = 5f;
@@ -15,5 +15,21 @@ public class Shot : MonoBehaviour
     void Update()
     {
         transform.position += Vector3.up * Time.deltaTime * Speed;
+
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        EnemyBase enemy = collision.GetComponent<EnemyBase>();
+
+        if (enemy != null)
+        {
+            enemy.TakeDamage();
+            Destroy(gameObject);
+
+        }
+
+
+
     }
 }

@@ -19,7 +19,24 @@ public class Enemy : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        Destroy(gameObject);
+        Debug.Log("He chocado con: " + collision.gameObject.name);
+
+        TwinBee player = collision.GetComponent<TwinBee>();
+        Shot shot = collision.GetComponent<Shot>();
+
+        if (player != null)
+        {
+            player.TakeDamage();
+        }
+
+        else if (shot != null)
+        {
+            TwinBee ship = FindAnyObjectByType<TwinBee>();
+            ship.AddScore(10);
+
+            Destroy(shot.gameObject);
+        }
+            Destroy(gameObject);
     }
 
 }

@@ -2,7 +2,6 @@ using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
-using UnityEngine.SceneManagement;
 
 
 public class TwinBee : MonoBehaviour
@@ -25,7 +24,8 @@ public class TwinBee : MonoBehaviour
     [SerializeField] private TMP_Text livesText;
     [SerializeField] private TMP_Text scoreText;
 
-    [SerializeField] private GameObject gameOverPanel;
+    [Header("Managers")]
+    [SerializeField] private GameManager gameManager;
 
     private void Awake()
     {
@@ -47,7 +47,6 @@ public class TwinBee : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        gameOverPanel.SetActive(false);
         UpdateUI();
     }
 
@@ -108,15 +107,8 @@ public class TwinBee : MonoBehaviour
         {
             Debug.Log("Game Over");
 
-            // Eliminar el visual de la nave cuando pierde todas las vidas + Desactivar el collider
-            GetComponentInChildren<SpriteRenderer>().enabled = false;
-            GetComponent<Collider2D>().enabled = false; 
-
-            // Muestra Menú Gamevover
-            gameOverPanel.SetActive(true);
-            // Para el juego
-            Time.timeScale = 0f;
-
+            gameManager.GameOver();
+            Destroy(gameObject);
             
         }
     }
@@ -134,11 +126,5 @@ public class TwinBee : MonoBehaviour
     {
         livesText.text = "Vidas: " + lives;
         scoreText.text = "Puntos: " + score;
-    }
-
-    public void RestartGame()
-    {
-        Time.timeScale = 1f;
-        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 }

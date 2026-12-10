@@ -3,7 +3,7 @@
     "name": "Player",
     "maps": [
         {
-            "name": "Twinbee",
+            "name": "Player",
             "id": "e9e73615-c1ec-4faa-be5d-083e55090edb",
             "actions": [
                 {

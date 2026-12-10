@@ -2,6 +2,7 @@ using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
+using UnityEngine.UIElements;
 
 
 public class Player : MonoBehaviour
@@ -27,6 +28,11 @@ public class Player : MonoBehaviour
     [Header("Managers")]
     [SerializeField] private GameManager gameManager;
 
+    private float minX;
+    private float maxX;
+    private float minY;
+    private float maxY;
+
     private void Awake()
     {
         
@@ -47,6 +53,20 @@ public class Player : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        // Ajustar personaje para que no salga limites de la cámara
+        Camera cam = Camera.main;
+
+        float height = cam.orthographicSize;
+        float width = height * cam.aspect;
+
+        Vector3 size = GetComponentInChildren<SpriteRenderer>().bounds.extents;
+
+        minX = cam.transform.position.x - width + size.x;
+        maxX= cam.transform.position.x + width - size.x;
+
+        minY = cam.transform.position.y - height + size.y;
+        maxY = cam.transform.position.y + height - size.y;
+
         UpdateUI();
     }
 
@@ -69,6 +89,14 @@ public class Player : MonoBehaviour
     private void FixedUpdate()
     {
         transform.position += (Vector3)(rawMovement * speed) * Time.deltaTime;
+
+        Vector3 position = transform.position;
+
+        position.x = Mathf.Clamp(position.x, minX, maxX);
+        position.y = Mathf.Clamp(position.y, minY, maxY);
+
+        transform.position = position;
+
     }
     private void OnDisable()
     {

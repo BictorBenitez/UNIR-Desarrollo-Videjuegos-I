@@ -1617,7 +1617,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6616658165738367612, guid: a0fbc310e9f5ea54c98a205832fd00f6, type: 3}
       propertyPath: m_Name
-      value: Enemy
+      value: EnemyBase
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -29,6 +29,7 @@ public class Player : MonoBehaviour
 
     [Header("Managers")]
     [SerializeField] private GameManager gameManager;
+    [SerializeField] private AudioSource damageSound;
 
     private float minX;
     private float maxX;
@@ -129,6 +130,7 @@ public class Player : MonoBehaviour
     public void TakeDamage()
     {
         lives = lives - 1;
+        damageSound.Play();
         UpdateUI();
 
         Debug.Log("Vidas Restantes" +  lives);

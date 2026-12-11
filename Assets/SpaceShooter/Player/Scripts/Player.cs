@@ -1,27 +1,28 @@
-using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
-using UnityEngine.UIElements;
 
 
 public class Player : MonoBehaviour
 {
     [Header ("Prefabs")]   
     [SerializeField] GameObject shotPrefab;
+    [SerializeField] GameObject shieldVisual;
     [SerializeField] Transform shotPosition;
 
     [Header("Input Actions")]
     [SerializeField] InputActionReference move;
     [SerializeField] InputActionReference shot;
-    [SerializeField] InputActionReference bomb;
+    [SerializeField] InputActionReference shield;
 
     [Header("Player Stats")]
     [SerializeField] private int lives = 3;
     [SerializeField] private int speed = 3;
     [SerializeField] private int score = 0;
-    [SerializeField] private float bombDelay = 1;
 
+    [Header("Shield")]
+    [SerializeField] private int shieldCharges = 1;
+    [SerializeField] private int maxShieldCharges = 3;
 
     [Header("User Interface")]
     [SerializeField] private TMP_Text livesText;
@@ -31,34 +32,46 @@ public class Player : MonoBehaviour
     [SerializeField] private GameManager gameManager;
     [SerializeField] private AudioSource damageSound;
 
+    // Los limites del mapa de movimiento
     private float minX;
     private float maxX;
     private float minY;
     private float maxY;
 
-    private void Awake()
-    {
-        
-    }
+    // Guarda movimiento, disparo y escudo
+    private Vector2 rawMovement;
+    private bool mustShot = false;
+    private bool activatedShield = false;
+
+    // Movimiento del Player
     private void OnEnable()
     {
         move.action.Enable();
         shot.action.Enable();
-        bomb.action.Enable();
-
+      
         move.action.started += OnMove;
         move.action.performed += OnMove;
         move.action.canceled += OnMove;
 
         shot.action.started += OnShot;
+
+        // Permite escudo
+        if (shield != null && shield.action != null)
+        {
+            shield.action.Enable();
+            shield.action.started += OnShield;
+        }
+        
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    // Prepara al player al iniciar el juego
     void Start()
     {
+        // Esconde el Escudo al iniciar
+        shieldVisual.SetActive(false);  
+
         // Ajustar personaje para que no salga limites de la cámara
         Camera cam = Camera.main;
-
         float height = cam.orthographicSize;
         float width = height * cam.aspect;
 
@@ -66,14 +79,13 @@ public class Player : MonoBehaviour
 
         minX = cam.transform.position.x - width + size.x;
         maxX= cam.transform.position.x + width - size.x;
-
         minY = cam.transform.position.y - height + size.y;
         maxY = cam.transform.position.y + height - size.y;
 
         UpdateUI();
     }
 
-    // Update is called once per frame
+    // Dispara cuando el jugador aprieta el botón de Shot
     void Update()
     {
         if (lives <= 0)
@@ -86,14 +98,12 @@ public class Player : MonoBehaviour
             mustShot = false;
             Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
         }
-        //transform.position += (Vector3)(rawMovement * speed) * Time.deltaTime;
+        
     }
-
     private void FixedUpdate()
     {
-        transform.position += (Vector3)(rawMovement * speed) * Time.deltaTime;
-
         Vector3 position = transform.position;
+        position += (Vector3)(rawMovement * speed) * Time.fixedDeltaTime;
 
         position.x = Mathf.Clamp(position.x, minX, maxX);
         position.y = Mathf.Clamp(position.y, minY, maxY);
@@ -101,34 +111,88 @@ public class Player : MonoBehaviour
         transform.position = position;
 
     }
+
+    // Quita los controles del player
     private void OnDisable()
     {
         move.action.Disable();
         shot.action.Disable();
-        bomb.action.Disable();
+        shield.action.Disable();
 
         move.action.started -= OnMove;
         move.action.performed -= OnMove;
         move.action.canceled -= OnMove;
 
         shot.action.started -= OnShot;
+        shield.action.started -= OnShield;
+
+        if (shield != null && shield.action != null)
+        {
+            shield.action.started -= OnShield;
+            shield.action.Disable();
+        }
     }
 
-    Vector2 rawMovement;
+
+    // Dirección del movimiento
     private void OnMove(InputAction.CallbackContext ctx)
     {
         rawMovement = ctx.ReadValue<Vector2>();
     }
 
-    bool mustShot = false;
+    // Disparar
     private void OnShot(InputAction.CallbackContext context)
     {
         mustShot = true;
     }
 
-    // Sirve para quitar vidas al jugador
+    private void OnShield(InputAction.CallbackContext context)
+    {
+        // Comprueba si puede activar el escudo
+        if (lives <= 0 || activatedShield || shieldCharges <= 0)
+              
+        {
+            return;
+        }
+
+        shieldCharges = shieldCharges - 1;
+        activatedShield = true;
+        shieldVisual.SetActive(true);
+
+        Debug.Log("Shield Charges: " + shieldCharges);
+    }
+
+    // Recupera una carga cuando el jugador coge el power up de Energía
+    public bool RechargeShield()
+    {
+        if (shieldCharges >= maxShieldCharges)
+        {
+            return false;
+        }
+
+        shieldCharges = shieldCharges + 1;
+
+        Debug.Log("Shield Charges" + shieldCharges);
+        return true;
+    }
+
+    // Sirve para quitar vidas al jugador por contacto o por EnemyShots
     public void TakeDamage()
     {
+        if (lives <= 0)
+        {
+            return;
+        }
+
+        // Absorbe daño si tiene el escudo activado
+        if (activatedShield)
+        {
+            activatedShield = false;
+            shieldVisual.SetActive(false);
+            return;
+        }
+
+        // Perder vidas y se updatea en el HUD
         lives = lives - 1;
         damageSound.Play();
         UpdateUI();

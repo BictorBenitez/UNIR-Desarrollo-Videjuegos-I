@@ -27,7 +27,7 @@
                     "priority": 0
                 },
                 {
-                    "name": "Bomb",
+                    "name": "Shield",
                     "type": "Button",
                     "id": "6db626be-4df6-4935-aa21-7470228aa2ef",
                     "expectedControlType": "",
@@ -133,18 +133,18 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Bomb",
+                    "action": "Shield",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
                 {
                     "name": "",
                     "id": "8100a5e1-1c2f-43a3-985f-c2671266682d",
-                    "path": "<Keyboard>/space",
+                    "path": "<Keyboard>/e",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "Bomb",
+                    "action": "Shield",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

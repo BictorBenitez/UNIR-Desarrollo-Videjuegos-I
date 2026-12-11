@@ -968,6 +968,11 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!1 &1049445068 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5584836975343782419, guid: f4c1b01a466d0044e8338bc14bca35d9, type: 3}
+  m_PrefabInstance: {fileID: 4220548467239318418}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1063128066
 GameObject:
   m_ObjectHideFlags: 0
@@ -1636,6 +1641,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3375882502563838900, guid: f4c1b01a466d0044e8338bc14bca35d9, type: 3}
+      propertyPath: shield
+      value: 
+      objectReference: {fileID: -7040909502500921764, guid: aa93e75c6f797da4087012b61fdc97dc, type: 3}
+    - target: {fileID: 3375882502563838900, guid: f4c1b01a466d0044e8338bc14bca35d9, type: 3}
       propertyPath: livesText
       value: 
       objectReference: {fileID: 59175924}
@@ -1651,6 +1660,10 @@ PrefabInstance:
       propertyPath: gameManager
       value: 
       objectReference: {fileID: 959110508}
+    - target: {fileID: 3375882502563838900, guid: f4c1b01a466d0044e8338bc14bca35d9, type: 3}
+      propertyPath: shieldVisual
+      value: 
+      objectReference: {fileID: 1049445068}
     - target: {fileID: 3375882502563838900, guid: f4c1b01a466d0044e8338bc14bca35d9, type: 3}
       propertyPath: gameOverPanel
       value: 

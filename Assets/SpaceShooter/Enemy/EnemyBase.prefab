@@ -24,8 +24,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 155172840898685165}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: 1, w: 0}
-  m_LocalPosition: {x: 0, y: 0.694, z: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.397, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -132,8 +132,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.00000017881393, y: -0.013795018}
-  m_Size: {x: 1.2378939, y: 1.3206642}
+  m_Offset: {x: 0.0022818446, y: 0.02012217}
+  m_Size: {x: 1.050779, y: 1.0872893}
   m_Direction: 0
 --- !u!114 &2062128168845066659
 MonoBehaviour:
@@ -150,10 +150,11 @@ MonoBehaviour:
   lives: 1
   points: 10
   Speed: 1
-  LifeTime: 10
+  LifeTime: 15
   shotPrefab: {fileID: 4844951571814281033, guid: df8f030d25ebf7c4bb03898f4e8286bf, type: 3}
   shotPosition: {fileID: 3753132389154209062}
   shotDelay: 1
+  entryHeight: 5
 --- !u!50 &2066666865642134038
 Rigidbody2D:
   serializedVersion: 5
@@ -206,14 +207,14 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7217014771636978467}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -1, w: 0}
+  m_LocalRotation: {x: 0, y: 0, z: 1, w: 0}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3753132389154209062}
   m_Father: {fileID: 1055052305246960432}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: -180}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 180}
 --- !u!212 &3602853076875970703
 SpriteRenderer:
   serializedVersion: 3
@@ -263,8 +264,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -3950741666185523010, guid: 89225b0fa78e22240b929cb24bfede38, type: 3}
-  m_Color: {r: 0.7735849, g: 0.18609823, b: 0.18609823, a: 1}
+  m_Sprite: {fileID: -8613746428151470745, guid: e6a455d1f40b1344aa3cf1db227c5d58, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0

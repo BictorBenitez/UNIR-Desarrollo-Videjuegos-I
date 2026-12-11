@@ -91,7 +91,7 @@ Transform:
   m_GameObject: {fileID: 5819830839045524668}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.057, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -117,6 +117,10 @@ MonoBehaviour:
   bomb: {fileID: -7040909502500921764, guid: aa93e75c6f797da4087012b61fdc97dc, type: 3}
   lives: 3
   speed: 8
+  score: 0
+  livesText: {fileID: 0}
+  scoreText: {fileID: 0}
+  gameManager: {fileID: 0}
 --- !u!50 &5305757825152278458
 Rigidbody2D:
   serializedVersion: 5
@@ -178,7 +182,7 @@ PolygonCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: 4}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -222,7 +226,7 @@ Transform:
   m_GameObject: {fileID: 8348239246810754632}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -4, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:

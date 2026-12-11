@@ -20,6 +20,8 @@ public class Player : MonoBehaviour
     [SerializeField] private int lives = 3;
     [SerializeField] private int speed = 3;
     [SerializeField] private int score = 0;
+    [SerializeField] private float bombDelay = 1;
+
 
     [Header("User Interface")]
     [SerializeField] private TMP_Text livesText;
@@ -147,12 +149,12 @@ public class Player : MonoBehaviour
         score = score + points;
         UpdateUI();
 
-        Debug.Log("Puntuación: " + score);
+        Debug.Log("Score: " + score);
     }
 
     private void UpdateUI()
     {
-        livesText.text = "Vidas: " + lives;
-        scoreText.text = "Puntos: " + score;
+        livesText.text = "Lives: " + lives;
+        scoreText.text = "Score: " + score;
     }
 }

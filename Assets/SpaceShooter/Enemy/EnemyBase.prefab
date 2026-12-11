@@ -149,8 +149,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   lives: 1
   points: 10
-  Speed: 3
-  LifeTime: 5
+  Speed: 1
+  LifeTime: 10
+  shotPrefab: {fileID: 4844951571814281033, guid: df8f030d25ebf7c4bb03898f4e8286bf, type: 3}
+  shotPosition: {fileID: 3753132389154209062}
+  shotDelay: 1
 --- !u!50 &2066666865642134038
 Rigidbody2D:
   serializedVersion: 5

@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class EnemyBase : MonoBehaviour
 {
@@ -8,16 +9,40 @@ public class EnemyBase : MonoBehaviour
     [SerializeField] private float Speed = 10f;
     [SerializeField] private float LifeTime = 10f;
 
+    [Header("Shooting")]
+    [SerializeField] private GameObject shotPrefab;
+    [SerializeField] private Transform shotPosition;
+    [SerializeField] private float shotDelay = 1f;
+
+    // 
+    [SerializeField] private float entryHeight = 5f;
+
+    private bool hasStartedShooting = false;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         Destroy(gameObject, LifeTime);
+      
     }
-
-    // Update is called once per frame
     void Update()
-    {
+    {   // Movimiento enemigo hacia abajo
         transform.position += Vector3.down * Time.deltaTime * Speed;
+
+        // Empieza a disparar cuando entre a la pantalla
+        if (transform.position.y <= entryHeight && hasStartedShooting == false)
+        {
+            hasStartedShooting = true;
+            StartCoroutine(ShotCoroutine());
+        }
+    }
+    private IEnumerator ShotCoroutine()
+    {
+        while (true)
+        {
+            yield return new WaitForSeconds(shotDelay);
+            Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+        }
     }
 
     public void TakeDamage()
@@ -43,6 +68,7 @@ public class EnemyBase : MonoBehaviour
         }
     }
 
+    // Player pierde vida si el enemigo lo toca
     private void OnTriggerEnter2D(Collider2D collision)
     {
         Debug.Log("He chocado con: " + collision.gameObject.name);

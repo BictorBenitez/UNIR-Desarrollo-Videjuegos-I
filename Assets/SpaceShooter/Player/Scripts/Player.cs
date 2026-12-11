@@ -21,8 +21,9 @@ public class Player : MonoBehaviour
     [SerializeField] private int score = 0;
 
     [Header("Shield")]
-    [SerializeField] private int shieldCharges = 1;
-    [SerializeField] private int maxShieldCharges = 3;
+    [SerializeField] private UnityEngine.UI.Slider shieldBar;
+    [SerializeField] private float shieldCooldown = 3f;
+    [SerializeField] private float shieldCooldownRemaining = 0f;
 
     [Header("User Interface")]
     [SerializeField] private TMP_Text livesText;
@@ -72,7 +73,8 @@ public class Player : MonoBehaviour
     void Start()
     {
         // Esconde el Escudo al iniciar
-        shieldVisual.SetActive(false);  
+        shieldVisual.SetActive(false);
+        shieldBar.value = 1f;
 
         // Ajustar personaje para que no salga limites de la cámara
         Camera cam = Camera.main;
@@ -95,6 +97,19 @@ public class Player : MonoBehaviour
         if (lives <= 0)
         {
             return;
+        }
+
+        // Rellena la barra de escudo mientras este en cooldown
+        if (shieldCooldownRemaining > 0f)
+        {
+            shieldCooldownRemaining = shieldCooldownRemaining - Time.deltaTime;
+
+            if (shieldCooldownRemaining < 0f)
+            {
+                shieldCooldownRemaining = 0f;
+            }
+
+            shieldBar.value = 1f - (shieldCooldownRemaining / shieldCooldown);
         }
 
         if (mustShot)
@@ -121,14 +136,12 @@ public class Player : MonoBehaviour
     {
         move.action.Disable();
         shot.action.Disable();
-        shield.action.Disable();
 
         move.action.started -= OnMove;
         move.action.performed -= OnMove;
         move.action.canceled -= OnMove;
 
         shot.action.started -= OnShot;
-        shield.action.started -= OnShield;
 
         if (shield != null && shield.action != null)
         {
@@ -153,31 +166,29 @@ public class Player : MonoBehaviour
     private void OnShield(InputAction.CallbackContext context)
     {
         // Comprueba si puede activar el escudo
-        if (lives <= 0 || activatedShield || shieldCharges <= 0)
+        if (lives <= 0 || activatedShield || shieldCooldownRemaining > 0)
               
         {
             return;
         }
 
-        shieldCharges = shieldCharges - 1;
         activatedShield = true;
         shieldVisual.SetActive(true);
+        shieldBar.value = 0f;
         shieldActivatedSFX.Play();
 
-        Debug.Log("Shield Charges: " + shieldCharges);
     }
 
     // Recupera una carga cuando el jugador coge el power up de Energía
     public bool RechargeShield()
     {
-        if (shieldCharges >= maxShieldCharges)
+        if (lives <= 0 || activatedShield || shieldCooldownRemaining <= 0f)
         {
             return false;
         }
 
-        shieldCharges = shieldCharges + 1;
-
-        Debug.Log("Shield Charges" + shieldCharges);
+        shieldCooldownRemaining = 0f;
+        shieldBar.value = 1f;
         return true;
     }
 
@@ -195,6 +206,7 @@ public class Player : MonoBehaviour
             activatedShield = false;
             shieldVisual.SetActive(false);
             shieldBrokenSFX.Play();
+            shieldCooldownRemaining = shieldCooldown;
             return;
         }
 

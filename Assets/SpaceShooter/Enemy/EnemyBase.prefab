@@ -148,7 +148,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   lives: 1
-  points: 10
+  points: 1
   Speed: 1
   LifeTime: 15
   shotPrefab: {fileID: 4844951571814281033, guid: df8f030d25ebf7c4bb03898f4e8286bf, type: 3}

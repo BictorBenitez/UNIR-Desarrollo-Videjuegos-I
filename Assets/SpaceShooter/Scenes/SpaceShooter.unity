@@ -1375,6 +1375,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   gameOverPanel: {fileID: 1953847431}
+  playerLevel2: {fileID: 3647324310208046664, guid: dba6aefa8cc67f04b8bc63247c394dbd, type: 3}
+  playerLevel3: {fileID: 390025114383003377, guid: 52dc114efea7c5944bc2e72705949663, type: 3}
+  enemiesPerLevel: 2
 --- !u!82 &959110509
 AudioSource:
   m_ObjectHideFlags: 0

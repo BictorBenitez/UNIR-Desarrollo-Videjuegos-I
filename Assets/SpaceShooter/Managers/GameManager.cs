@@ -5,7 +5,14 @@ public class GameManager : MonoBehaviour
 {
     [Header("User Interface")]
     [SerializeField] private GameObject gameOverPanel;
-    
+
+    [Header("Ship Upgrades")]
+    [SerializeField] private Player playerLevel2;
+    [SerializeField] private Player playerLevel3;
+    [SerializeField, Min(1)] private int enemiesPerLevel = 2;
+ 
+    private int currentLevel = 1;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -13,6 +20,20 @@ public class GameManager : MonoBehaviour
         gameOverPanel.SetActive(false);
     }
 
+    // Mejora el Spaceship cuando elimines X enemigos
+    public void CheckShipLevel(Player player, int score)
+    {
+        if (currentLevel == 1 && score == enemiesPerLevel && playerLevel2 != null)
+        {
+            currentLevel = 2;
+            player.UpgradeShip(playerLevel2);
+        }
+        else if (currentLevel == 2 && score == enemiesPerLevel * 2 && playerLevel3 != null)
+        {
+            currentLevel = 3;
+            player.UpgradeShip(playerLevel3);
+        }
+    }
     public void GameOver()
     {
         gameOverPanel.SetActive(true);

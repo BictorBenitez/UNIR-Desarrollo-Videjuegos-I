@@ -468,12 +468,13 @@ MonoBehaviour:
   shotPosition: {fileID: 4212602469680776571}
   move: {fileID: -3343291401431892187, guid: aa93e75c6f797da4087012b61fdc97dc, type: 3}
   shot: {fileID: -6158368553501701722, guid: aa93e75c6f797da4087012b61fdc97dc, type: 3}
-  shield: {fileID: 0}
+  shield: {fileID: -7040909502500921764, guid: aa93e75c6f797da4087012b61fdc97dc, type: 3}
   lives: 3
   speed: 8
   score: 0
-  shieldCharges: 1
-  maxShieldCharges: 3
+  shieldBar: {fileID: 0}
+  shieldCooldown: 20
+  shieldCooldownRemaining: 0
   livesText: {fileID: 0}
   scoreText: {fileID: 0}
   gameManager: {fileID: 0}
@@ -642,7 +643,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -354191649082998739, guid: e7a6c1b84ed45ab4da21cc6936668173, type: 3}
+  m_Sprite: {fileID: -2600750394082780314, guid: 16c22c365d2a52748920a59e8c40e016, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

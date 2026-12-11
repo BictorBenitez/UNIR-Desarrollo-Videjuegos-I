@@ -10,6 +10,12 @@ public class Player : MonoBehaviour
     [SerializeField] GameObject shieldVisual;
     [SerializeField] Transform shotPosition;
 
+    [Header("Weapon")]
+    [SerializeField] private Transform shotPositionLeft;
+    [SerializeField] private Transform shotPositionRight;
+    [SerializeField] private Transform shotPositionMiddle;
+
+
     [Header("Input Actions")]
     [SerializeField] InputActionReference move;
     [SerializeField] InputActionReference shot;
@@ -74,7 +80,6 @@ public class Player : MonoBehaviour
     {
         // Esconde el Escudo al iniciar
         shieldVisual.SetActive(false);
-        shieldBar.value = 1f;
 
         // Ajustar personaje para que no salga limites de la cámara
         Camera cam = Camera.main;
@@ -88,6 +93,15 @@ public class Player : MonoBehaviour
         minY = cam.transform.position.y - height + size.y;
         maxY = cam.transform.position.y + height - size.y;
 
+        shieldVisual.SetActive(activatedShield);
+        if (activatedShield)
+        {
+            shieldBar.value = 0f;
+        }
+        else
+        {
+            shieldBar.value = 1f - (shieldCooldownRemaining / shieldCooldown);
+        }
         UpdateUI();
     }
 
@@ -115,10 +129,32 @@ public class Player : MonoBehaviour
         if (mustShot)
         {
             mustShot = false;
-            Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+            FireShots();
         }
         
     }
+
+    // Disparo doble cuando sea el nivel correspondiente
+    private void FireShots()
+    {
+        if (shotPositionLeft != null && shotPositionRight != null)
+        {
+            Instantiate(shotPrefab, shotPositionLeft.position, Quaternion.identity);
+            Instantiate(shotPrefab, shotPositionRight.position, Quaternion.identity);
+
+            if (shotPositionMiddle != null)
+            {
+                Instantiate(shotPrefab, shotPositionMiddle.position, Quaternion.identity);
+            }
+
+        }
+
+        else
+        {
+            Instantiate(shotPrefab, shotPosition.position, Quaternion.identity);
+        }
+    }
+
     private void FixedUpdate()
     {
         Vector3 position = transform.position;
@@ -227,13 +263,54 @@ public class Player : MonoBehaviour
         }
     }
 
+    // Remplaza el Spaceship cuando consigue el objetivo de nivel
+    public void UpgradeShip(Player nextShipPrefab)
+    {
+        // Guarda la posición de la nave antes de subir de nivel
+        Vector3 upgradePosition = transform.position;
+        Quaternion upgradeRotation = transform.rotation;
+        Vector2 previousMovement = rawMovement;
+
+        // Guarda el cooldown Shield de la anterior Nave
+        float remainingFraction = shieldCooldownRemaining / shieldCooldown;
+
+        Debug.Log("Old ship position: " + upgradePosition);
+
+        // Desconecta la nave anterior antes de poner la nueva
+        gameObject.SetActive(false);
+
+        // Crea la nave nueva
+        Player nextShip = Instantiate(nextShipPrefab, upgradePosition, upgradeRotation);
+
+        // Mantén su movimiento y stats actual de la anterior nave
+        nextShip.rawMovement = previousMovement;
+        nextShip.lives = lives;
+        nextShip.score = score;
+
+        // Conecta la nueva nave al GameManager
+        nextShip.gameManager = gameManager;
+        nextShip.livesText = livesText;
+        nextShip.scoreText = scoreText;
+        nextShip.shieldBar = shieldBar;
+
+        // Aplica el Shield en caso que lo tuviera la anterior
+        nextShip.activatedShield = activatedShield;
+        nextShip.shieldCooldownRemaining = remainingFraction * nextShip.shieldCooldown;
+
+        Debug.Log("New ship position: " + nextShip.transform.position);
+
+        // Elimina la old Spaceship
+        Destroy(gameObject);
+    }
+
     // Sistema de puntuación al eliminar naves enemigas
     public void AddScore(int points)
     {
         score = score + points;
         UpdateUI();
 
-        Debug.Log("Score: " + score);
+        // Debug.Log("Score: " + score);
+        gameManager.CheckShipLevel(this, score);
     }
 
     private void UpdateUI()

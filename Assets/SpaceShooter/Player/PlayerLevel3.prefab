@@ -147,7 +147,7 @@ PrefabInstance:
       objectReference: {fileID: -354191649082998739, guid: e7a6c1b84ed45ab4da21cc6936668173, type: 3}
     - target: {fileID: 3375882502563838900, guid: f4c1b01a466d0044e8338bc14bca35d9, type: 3}
       propertyPath: speed
-      value: 15
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 3375882502563838900, guid: f4c1b01a466d0044e8338bc14bca35d9, type: 3}
       propertyPath: shieldVisual

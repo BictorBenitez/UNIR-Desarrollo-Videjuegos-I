@@ -148,7 +148,7 @@ PrefabInstance:
       objectReference: {fileID: 8587340271344757162, guid: e2591c36284a57242bebc2b99d86bdc1, type: 3}
     - target: {fileID: 3375882502563838900, guid: f4c1b01a466d0044e8338bc14bca35d9, type: 3}
       propertyPath: speed
-      value: 12
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 3375882502563838900, guid: f4c1b01a466d0044e8338bc14bca35d9, type: 3}
       propertyPath: shieldVisual
@@ -156,7 +156,7 @@ PrefabInstance:
       objectReference: {fileID: 5892184675690715119}
     - target: {fileID: 3375882502563838900, guid: f4c1b01a466d0044e8338bc14bca35d9, type: 3}
       propertyPath: shieldCooldown
-      value: 15
+      value: 12
       objectReference: {fileID: 0}
     - target: {fileID: 3375882502563838900, guid: f4c1b01a466d0044e8338bc14bca35d9, type: 3}
       propertyPath: shieldBrokenSFX

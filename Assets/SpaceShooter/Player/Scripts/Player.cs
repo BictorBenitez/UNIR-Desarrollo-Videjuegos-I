@@ -37,7 +37,6 @@ public class Player : MonoBehaviour
 
     [Header("Managers")]
     [SerializeField] private GameManager gameManager;
-    [SerializeField] private AudioSource damageSound;
 
     [Header("Shield Audio")]
     [SerializeField] private AudioSource shieldActivatedSFX;
@@ -248,7 +247,6 @@ public class Player : MonoBehaviour
 
         // Perder vidas y se updatea en el HUD
         lives = lives - 1;
-        damageSound.Play();
         UpdateUI();
 
         Debug.Log("Vidas Restantes" +  lives);

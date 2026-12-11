@@ -1,16 +1,19 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using TMPro;
 
 public class GameManager : MonoBehaviour
 {
     [Header("User Interface")]
     [SerializeField] private GameObject gameOverPanel;
+    [SerializeField] private TMP_Text levelText;
 
     [Header("Ship Upgrades")]
     [SerializeField] private Player playerLevel2;
     [SerializeField] private Player playerLevel3;
     [SerializeField, Min(1)] private int enemiesPerLevel = 2;
- 
+    [SerializeField] private AudioSource levelUpSFX;
+
     private int currentLevel = 1;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -18,6 +21,7 @@ public class GameManager : MonoBehaviour
     {
         Time.timeScale = 1f;
         gameOverPanel.SetActive(false);
+        levelText.text = "Level: " + currentLevel;
     }
 
     // Mejora el Spaceship cuando elimines X enemigos
@@ -27,13 +31,22 @@ public class GameManager : MonoBehaviour
         {
             currentLevel = 2;
             player.UpgradeShip(playerLevel2);
+            ShowLevelUp();
         }
         else if (currentLevel == 2 && score == enemiesPerLevel * 2 && playerLevel3 != null)
         {
             currentLevel = 3;
             player.UpgradeShip(playerLevel3);
+            ShowLevelUp();
         }
     }
+
+    private void ShowLevelUp()
+    {
+        levelText.text = "Level: " + currentLevel;
+        levelUpSFX.Play();
+    }
+
     public void GameOver()
     {
         gameOverPanel.SetActive(true);

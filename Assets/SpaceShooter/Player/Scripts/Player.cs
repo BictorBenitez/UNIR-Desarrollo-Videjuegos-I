@@ -32,6 +32,10 @@ public class Player : MonoBehaviour
     [SerializeField] private GameManager gameManager;
     [SerializeField] private AudioSource damageSound;
 
+    [Header("Shield Audio")]
+    [SerializeField] private AudioSource shieldActivatedSFX;
+    [SerializeField] private AudioSource shieldBrokenSFX;
+
     // Los limites del mapa de movimiento
     private float minX;
     private float maxX;
@@ -158,6 +162,7 @@ public class Player : MonoBehaviour
         shieldCharges = shieldCharges - 1;
         activatedShield = true;
         shieldVisual.SetActive(true);
+        shieldActivatedSFX.Play();
 
         Debug.Log("Shield Charges: " + shieldCharges);
     }
@@ -184,11 +189,12 @@ public class Player : MonoBehaviour
             return;
         }
 
-        // Absorbe daño si tiene el escudo activado
+        // Absorbe daño si tiene el escudo activado y se rompe el escudo + Sonido Escudo Roto
         if (activatedShield)
         {
             activatedShield = false;
             shieldVisual.SetActive(false);
+            shieldBrokenSFX.Play();
             return;
         }
 
